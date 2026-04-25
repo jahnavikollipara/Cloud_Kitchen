@@ -122,4 +122,43 @@ https://drive.google.com/file/d/1LFU3j2_gia2obP4Gg22ZHpn-xdiNjzVo/view?usp=shari
 
 ---
 
-## 📂 Project Structure
+## 📂 Project Structure:
+
+<img width="1440" height="920" alt="image" src="https://github.com/user-attachments/assets/1bf9ae0c-1524-44d4-abd2-a656d11c01a7" />
+
+<img width="361" height="379" alt="image" src="https://github.com/user-attachments/assets/7d49df07-fd89-4033-a1a9-57e84445ac84" />
+
+
+---
+
+##  ⚙️ Installation
+
+1. Clone the repository
+```bash
+git clone https://github.com/your-username/home-food-app.git
+
+2.Install dependencies
+npm install
+
+3.Start the app
+npm start
+
+---
+
+## Future Enhancements:
+
+Real-time tracking using Google Maps
+Razorpay / UPI payment integration
+Push notifications
+Ratings & reviews system
+Admin dashboard
+
+---
+
+## 🎯 Goal
+
+To build a real-world food delivery platform that supports:
+
+Home-based food businesses
+Seamless ordering experience
+Multi-role system (Customer, Chef, Driver)
