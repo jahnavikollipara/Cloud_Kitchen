@@ -97,7 +97,28 @@ This is a React + Firebase-based Home Food Ordering Application where users can 
 - **Backend:** Firebase (Firestore, Authentication, Storage)
 - **Styling:** CSS (Responsive Design)
 - **State Management:** React Hooks
-- **Routing:** React Router
+- **Routing:** React 
+
+## OUTPUT:
+Main page:
+<img width="1353" height="625" alt="image" src="https://github.com/user-attachments/assets/3ac25ae1-9d5e-40eb-b817-9b35258a3ce2" />
+Live Demo:
+
+1.HOME-CHEF Page:
+https://drive.google.com/file/d/1LoABm3Er5W2Asr4mVA84p7uslkRchu0m/view?usp=sharing
+
+After Adding the dish(Menu) it will store in firebase(which store the data like database)
+<img width="1026" height="520" alt="image" src="https://github.com/user-attachments/assets/fd4c8658-beb9-42ef-9227-db6dcbb17cee" />
+
+2.Order page:
+https://drive.google.com/file/d/1la6O4jKi7zWNJsACev0F-6Ww1rv5EIqL/view?usp=sharing
+
+3.Delivary Page:
+https://drive.google.com/file/d/1LFU3j2_gia2obP4Gg22ZHpn-xdiNjzVo/view?usp=sharing
+
+
+
+
 
 ---
 
